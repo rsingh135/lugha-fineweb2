@@ -8,6 +8,6 @@ Lugha-Llama is an Africa-centric language model obtained by adapting a pre-train
 
 We combine WURA data with high-quality English documents from [FineWeb-Edu](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1) and [OpenWebMath](https://huggingface.co/datasets/open-web-math/open-web-math) to produce Lugha-Llama-Edu and Lugha-Llama-Maths models respectively.
 
-On the challenging [IrokoBench](https://huggingface.co/collections/masakhane/irokobench-665a21b6d4714ed3f81af3b1) dataset, our models consistently achieve the best performance amongst similary-sized baselines. We demonstrate our findings in our paper [Adapting Large Language Models for African Languages:
+On the challenging [IrokoBench](https://huggingface.co/collections/masakhane/irokobench-665a21b6d4714ed3f81af3b1) dataset, our models consistently achieve the best performance amongst similary-sized baselines. We demonstrate the findings in our paper [Adapting Large Language Models for African Languages:
 The Lugha-Llama Model]()
 
