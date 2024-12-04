@@ -19,3 +19,10 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 - [x] Data
 - [x] SFT code
 
+## Model card
+
+Here are some quick facts about our main Lugha-Llama model: []().
+* Base model: [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
+* Continued training: 10B tokens
+
+
