@@ -11,3 +11,11 @@ We combine WURA data with high-quality English documents from [FineWeb-Edu](http
 On the challenging [IrokoBench](https://huggingface.co/collections/masakhane/irokobench-665a21b6d4714ed3f81af3b1) dataset, our models consistently achieve the best performance amongst similary-sized baselines. We demonstrate the findings in our paper [Adapting Large Language Models for African Languages:
 The Lugha-Llama Model]()
 
+Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](https://www.cs.princeton.edu/~awettig/)\*, [David Ifeoluwa Adelani](https://dadelani.github.io/), [Christiane Fellbaum](https://www.cs.princeton.edu/people/profile/fellbaum) (* equal contribution)
+
+## Release Progress
+
+- [x] Lugha-Llama models
+- [x] Data
+- [x] SFT code
+
