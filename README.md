@@ -15,9 +15,9 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 
 ## Release Progress
 
-- [x] Lugha-Llama models
-- [x] Lugha-Llama data
-- [x] SFT code
+- [] Lugha-Llama models
+- [] Lugha-Llama data
+- [] SFT code
 
 ## Model card
 
