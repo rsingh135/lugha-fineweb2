@@ -916,6 +916,11 @@ class Trainer(HFTrainer):
             # First, disable HF's data skip
             self.args.ignore_data_skip = True
 
+            epoch_size = len(self.train_dataset) * self.args.world_size
+            assert dataset_state_dict["sample_in_epoch"] - dataset_state_dict["epoch"] * epoch_size == dataset_state_dict["sample_in_epoch"] % epoch_size
+
+            dataset_state_dict["sample_in_epoch"] = dataset_state_dict["sample_in_epoch"] - dataset_state_dict["epoch"] * epoch_size
+
             # Load the dataset state and reinit the dataloader
             logger.warn(f"Resume streaming dataset state from {checkpoint}: {dataset_state_dict}")
             self.train_dataset.load_state_dict(dataset_state_dict)
