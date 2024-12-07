@@ -15,14 +15,27 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 
 ## Release Progress
 
-- [x] Lugha-Llama models
-- [x] Data
-- [x] SFT code
+- [] Lugha-Llama models
+- [X] Lugha-Llama data
+- [X] SFT code
 
 ## Model card
 
 Here are some quick facts about our main Lugha-Llama model: []().
 * Base model: [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
 * Continued training: 10B tokens
+
+
+## Download the models
+
+All our models are available on Hugging Face. The Lugha-Llama models are based on Llama-3.1-8B.
+
+| Model                   | HF Link                            |
+|-------------------------|------------------------------------|
+| Lugha-Llama             | [princeton-nlp/Lugha-Llama]()      |                                                                                          |                                                                                          |
+| Lugha-Llama-edu         | [princeton-nlp/Lugha-Llama-Edu]()  |
+| Lugha-Llama-math        | [princeton-nlp/Lugha-Llama-Math]() |
+
+
 
 
