@@ -5,9 +5,7 @@
 This is the homepage for **Lugha-Llama**.
 
 Large language models (LLMs) have achieved impressive results in a wide range of natural language applications. However, they often struggle to recognize low-resource languages, and in particular African languages, which are
-not well represented in large training corpora. To address this issue, the study introduces Lugha-Llama an Africa-centric language model.
-
-Lugha-Llama model is developed through continual pretraining with [WURA dataset](https://huggingface.co/datasets/castorini/wura), a large African languages corpora which consists of sixteen low-resource African languages and four high-resource 
+not well represented in large training corpora. To address this issue, the study introduces Lugha-Llama an Africa-centric language model developed through continual pretraining with [WURA dataset](https://huggingface.co/datasets/castorini/wura), a large African languages corpora which consists of sixteen low-resource African languages and four high-resource 
 languages commonly spoken on the African continent.
 
 We use [UniMax sampling](https://openreview.net/forum?id=kXwdL1cWOAi) to sample as uniformly as possible across languages while limiting the number of times data is repeated and upsample rare languages by at most four epochs.
