@@ -28,7 +28,7 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 Here are some quick facts about the Lugha-Llama model: []().
 * Base model: [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
 * Continued training: 10B tokens
-* Translated swahili data 200M tokens [FineWeb_Edu-swahili-translated](https://huggingface.co/datasets/princeton-nlp/fineweb_edu-swahili-translated)
+* Translated Swahili data 200M tokens [FineWeb_Edu-swahili-translated](https://huggingface.co/datasets/princeton-nlp/fineweb_edu-swahili-translated)
 
 
 ## Download the models
