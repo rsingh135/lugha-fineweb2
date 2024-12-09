@@ -8,7 +8,7 @@ Large language models (LLMs) have achieved impressive results in a wide range of
 not well represented in large training corpora. To address this issue, the study introduces Lugha-Llama an Africa-centric language model developed through continual pretraining with [WURA dataset](https://huggingface.co/datasets/castorini/wura), a large African languages corpora which consists of sixteen low-resource African languages and four high-resource 
 languages commonly spoken on the African continent.
 
-We use [UniMax sampling](https://openreview.net/forum?id=kXwdL1cWOAi) to sample as uniformly as possible across languages while limiting the number of times data is repeated and upsample rare languages by at most four epochs.
+Using [UniMax sampling](https://openreview.net/forum?id=kXwdL1cWOAi), we sample as uniformly as possible across languages while limiting the number of times data is repeated and upsample rare languages by at most four epochs.
 We combine [WURA data](https://huggingface.co/datasets/castorini/wura) with high-quality English documents from [FineWeb-Edu](https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1) and [OpenWebMath](https://huggingface.co/datasets/open-web-math/open-web-math) which results in improved Lugha-Llama-Edu and Lugha-Llama-Maths models respectively.
 
 On the challenging [IrokoBench](https://huggingface.co/collections/masakhane/irokobench-665a21b6d4714ed3f81af3b1) dataset, our models consistently achieve the best performance amongst similary-sized baselines. 
