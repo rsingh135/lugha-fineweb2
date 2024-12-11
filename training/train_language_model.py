@@ -9,13 +9,14 @@ import functools
 from transformers import (
     AutoConfig,
     AutoTokenizer,
+    AutoModelForCausalLM,
     HfArgumentParser,
     set_seed,
 )
 
-from training.modeling_flash_llama import LlamaForCausalLM
+from training.modeling_flash_llama import LlamaForCausalLM as VarLenLlamaForCausalLM
 from training.trainer import Trainer, TrainingArguments
-from training.dataset import build_dataset, DataCollator, DataArguments
+from training.dataset import build_dataset, DataCollator, VarLenDataCollator, DataArguments
 from training.dataset import logger as dataset_logger
 
 
@@ -89,6 +90,8 @@ class ScriptArguments:
     tokenized_mds_validation: List[str] = field(default_factory=list, metadata={"help": "Paths to tokenized validation datasets in MDS format"})
     tokenized_mds_test: List[str] = field(default_factory=list, metadata={"help": "Paths to tokenized test datasets in MDS format"})
 
+    no_varlen_attention: bool = field(default=False, metadata={"help": "Whether to use variable length attention or not"})
+
 
 def main():
     # See all possible arguments in src/transformers/training_args.py
@@ -155,18 +158,20 @@ def main():
 
     config.pad_token_id = 0
 
+    model_cls = AutoModelForCausalLM if script_args.no_varlen_attention else VarLenLlamaForCausalLM
     if script_args.model_name_or_path:
-        model = LlamaForCausalLM.from_pretrained(
+        model = model_cls.from_pretrained(
             script_args.model_name_or_path,
             from_tf=bool(".ckpt" in script_args.model_name_or_path),
             config=config,
             cache_dir=script_args.cache_dir,
             revision=script_args.model_revision,
             use_auth_token=True if script_args.use_auth_token else None,
+            **({"attn_implementation": "flash_attention_2"} if script_args.no_varlen_attention else {})
         )
     else:
-        logger.warning(f"Initializing new LlamaForCausalLM from scratch")
-        model = LlamaForCausalLM(config)
+        logger.warning(f"Initializing new model from scratch")
+        model = model_cls(config, **({"attn_implementation": "flash_attention_2"} if script_args.no_varlen_attention else {}))
 
     if script_args.tokenizer_name is not None and script_args.model_name_or_path != script_args.tokenizer_name:
         model.resize_token_embeddings(len(tokenizer))
@@ -194,7 +199,7 @@ def main():
             for x in script_args.tokenized_mds_test
         }
 
-    data_collator = DataCollator(tokenizer, data_args)
+    data_collator = (DataCollator if script_args.no_varlen_attention else VarLenDataCollator)(tokenizer, data_args)
 
     # Initialize our Trainer
     trainer = Trainer(
@@ -207,12 +212,15 @@ def main():
     )
 
     if trainer.is_fsdp_enabled:
-        # Identify which modules have "_fsdp_wrap" attribute set to True and wrap these
-        def fsdp_policy_fn(module):
-            return getattr(module, "_fsdp_wrap", False)
+        import functools
+        from torch.distributed.fsdp.wrap import lambda_auto_wrap_policy
+
+        def layer_policy_fn(module):
+            return "decoderlayer" in module.__class__.__name__.lower()
 
         auto_wrap_policy = functools.partial(lambda_auto_wrap_policy,
-                                             lambda_fn=fsdp_policy_fn)
+                                             lambda_fn=layer_policy_fn)
+
         trainer.accelerator.state.fsdp_plugin.auto_wrap_policy = auto_wrap_policy
 
     # Training

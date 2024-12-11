@@ -52,6 +52,9 @@ class DataCollator:
             label_seq[:len(item["input_ids"])] = torch.tensor(item["input_ids"], dtype=torch.long)
             input_seq[:len(item["input_ids"])] = torch.tensor(item["input_ids"], dtype=torch.long)
 
+            input_ids.append(input_seq)
+            labels.append(label_seq)
+
         input_ids = torch.stack(input_ids, dim=0)
         labels = torch.stack(labels, dim=0)
 
