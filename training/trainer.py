@@ -329,7 +329,7 @@ class Trainer(HFTrainer):
 
         return inputs
 
-    def compute_loss(self, model, inputs, return_outputs=False, return_output_and_metrics=False):
+    def compute_loss(self, model, inputs, return_outputs=False, return_output_and_metrics=False, num_items_in_batch=None):
         """
         How the loss is computed by Trainer. By default, all models return the loss in the first element.
 

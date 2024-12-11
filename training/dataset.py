@@ -38,6 +38,31 @@ class DataCollator:
         self.tokenizer = tokenizer
         self.args = args
 
+    @torch.no_grad()
+    def __call__(self, features):
+        input_ids = []
+        labels = []
+
+        max_len = max(len(item["input_ids"]) for item in features)
+
+        for item in features:
+            label_seq = torch.zeros(max_len, dtype=torch.long) - 100
+            input_seq = torch.zeros(max_len, dtype=torch.long)
+
+            label_seq[:len(item["input_ids"])] = torch.tensor(item["input_ids"], dtype=torch.long)
+            input_seq[:len(item["input_ids"])] = torch.tensor(item["input_ids"], dtype=torch.long)
+
+        input_ids = torch.stack(input_ids, dim=0)
+        labels = torch.stack(labels, dim=0)
+
+        return dict(input_ids=input_ids, labels=labels)
+
+
+class VarLenDataCollator:
+    def __init__(self, tokenizer, args: DataArguments):
+        self.tokenizer = tokenizer
+        self.args = args
+
     def subsplit_indices(self, indices: List[Tuple[int, int]], subsplit_length: int):
         result = []
         for start, end in indices:
