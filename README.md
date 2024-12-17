@@ -19,7 +19,7 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 
 ## Release Progress
 
-- [] Lugha-Llama models
+- [X] Lugha-Llama models
 - [X] Lugha-Llama data
 - [X] SFT code
 
@@ -33,7 +33,7 @@ Here are some quick facts about the Lugha-Llama model: []().
 
 ## Download the models
 
-All our models are available on Hugging Face. The Lugha-Llama models are based on Llama-3.1-8B.
+All our models are available on Huggingface. The Lugha-Llama models are based on Llama-3.1-8B.
 
 | Model                   | HF Link                            |
 |-------------------------|------------------------------------|
