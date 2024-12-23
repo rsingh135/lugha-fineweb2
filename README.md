@@ -1,6 +1,6 @@
 # Lugha-Llama
 
-[[Paper]()] [[HF Page]()]
+[[Paper]()] [[HF Page](https://huggingface.co/Lugha-Llama)]
 
 This is the homepage for **Lugha-Llama**.
 
@@ -25,7 +25,7 @@ Authors: [Happy Buzaaba](https://buzaabah.github.io/)\*, [Alexander Wettig](http
 
 ## Model card
 
-Here are some quick facts about the Lugha-Llama model: []().
+Here are some quick facts about the Lugha-Llama model: [Lugha-Llama/Lugha-Llama-8B-wura](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura).
 * Base model: [meta-llama/Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B)
 * Continued training: 10B tokens
 * Translated Swahili data 200M tokens: [FineWeb_Edu-swahili-translated](https://huggingface.co/datasets/princeton-nlp/fineweb_edu-swahili-translated)
@@ -35,11 +35,11 @@ Here are some quick facts about the Lugha-Llama model: []().
 
 All our models are available on Huggingface. The Lugha-Llama models are based on Llama-3.1-8B.
 
-| Model                   | HF Link                            |
-|-------------------------|------------------------------------|
-| Lugha-Llama             | [princeton-nlp/Lugha-Llama]()      |                                                                                          |                                                                                          |
-| Lugha-Llama-edu         | [princeton-nlp/Lugha-Llama-Edu]()  |
-| Lugha-Llama-math        | [princeton-nlp/Lugha-Llama-Math]() |
+| Model                   | HF Link                                                                                             |
+|-------------------------|-----------------------------------------------------------------------------------------------------|
+| Lugha-Llama             | [Lugha-Llama/Lugha-Llama-8B-wura](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura)           |                                                                                          |                                                                                          |
+| Lugha-Llama-edu         | [Lugha-Llama/Lugha-Llama-8B-wura_edu](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_edu)   |
+| Lugha-Llama-math        | [Lugha-Llama/Lugha-Llama-8B-wura_math](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_math) |
 
 
 
