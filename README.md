@@ -36,9 +36,8 @@ Here are some quick facts about the Lugha-Llama model: [Lugha-Llama/Lugha-Llama-
 </p>
 
 <p align="center">
-<em> Lugha-Llama performance on IrokoBench [Adelani et al., 2024](https://arxiv.org/abs/2406.03368) Languages in italic
-are not present in the continual pre-training data. †: We exclude the high-resource languages English (eng) and French (fra) from the average, 
-as they would otherwise skew the results due to strong English base models.</em>
+<em> Lugha-Llama performance on [IrokoBench](https://arxiv.org/abs/2406.03368). Languages in italic
+are not present in the continual pre-training data. † high-resource languages English (eng) and French (fra) are excluded from average.</em>
 </p>
 
 
