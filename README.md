@@ -31,6 +31,17 @@ Here are some quick facts about the Lugha-Llama model: [Lugha-Llama/Lugha-Llama-
 * Translated Swahili data 200M tokens: [FineWeb_Edu-swahili-translated](https://huggingface.co/datasets/princeton-nlp/fineweb_edu-swahili-translated)
 
 
+<p align="center">
+  <img width="80%" alt="Main Result" src="./images/main_result.png">
+</p>
+
+<p align="center">
+<em> Lugha-Llama performance on IrokoBench [Adelani et al., 2024](https://arxiv.org/abs/2406.03368) Languages in italic
+are not present in the continual pre-training data. †: We exclude the high-resource languages English (eng) and French (fra) from the average, 
+as they would otherwise skew the results due to strong English base models.</em>
+</p>
+
+
 ## Download the models
 
 All our models are available on Huggingface. The Lugha-Llama models are based on Llama-3.1-8B.
