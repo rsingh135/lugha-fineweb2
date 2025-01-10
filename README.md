@@ -32,7 +32,7 @@ Here are some quick facts about the Lugha-Llama model: [Lugha-Llama/Lugha-Llama-
 
 
 <p align="center">
-  <img width="80%" alt="Main Result" src="./images/main_result.png">
+  <img width="60%" alt="Main Result" src="./images/main_result.png">
 </p>
 
 <p align="center">
