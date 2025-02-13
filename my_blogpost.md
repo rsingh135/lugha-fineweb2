@@ -23,3 +23,12 @@ languages by at most four epochs and train on WURA data (10 billion tokens) to o
 We combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), 
 in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-8B-wura\_edu and Lugha-Llama-8B-wura\_math respectively.
 
+<p align="center">
+  <img width="60%" alt="Main Result" src="./images/Main_table.png">
+</p>
+
+<p align="center">
+<em> Performances of Lugha-Llama models on <a href="https://arxiv.org/abs/2406.03368"> [IrokoBench]</a>. Languages in italic
+are not present in the continual pre-training data. † high-resource languages English (eng) and French (fra) are excluded from average.</em>
+</p>
+
