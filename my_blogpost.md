@@ -17,7 +17,7 @@ The languages include Swahili, Amharic, Tigrinya, Oromo, Somali, Kinyarwanda, Ha
 IsiZulu, IsiXhosa, Sotho, Nyanja, Shona, Malagasy, Egyptian Arabic, English, French, and Portuguese.
 
 ### Main Result
-We sample from a multilingual unbalanced WURA corpus using [UniMax sampling] (https://arxiv.org/abs/2304.09151), which attempts to 
+We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to 
 sample as uniformly as possible across languages while limiting the number of times data is repeated. We up-sample rare
 languages by at most four epochs and train on WURA data (10 billion tokens) to obtain Lugha-Llama-8B-wura. 
 We combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), 
