@@ -29,11 +29,12 @@ All our [**Lugha-Llama**](https://huggingface.co/Lugha-Llama) models are availab
 ### Main Result
 
 <p align="center">
+By evaluating on the complex IrokoBench, we show that Lugha-Llama models outperfom baselines on all the tasks. 
+Languages in italic are not present in the continual pre-training data. † high-resource languages English (eng) and 
+French (fra) are excluded from average.
+</p>
+<p align="center">
   <img width="60%" alt="Main Result" src="./images/Main_table.png">
 </p>
 
-<p align="center">
-<em> Performances of Lugha-Llama models on <a href="https://arxiv.org/abs/2406.03368"> [IrokoBench]</a>. Languages in italic
-are not present in the continual pre-training data. † high-resource languages English (eng) and French (fra) are excluded from average.</em>
-</p>
 
