@@ -6,7 +6,7 @@ How to adapt large language models (LLMs) to low-resource African languages that
 training datasets is the question we answer in this blogpost. Although LLMs achieve impressive results in a wide range 
 of natural language applications, they often struggle to recognize low-resource African languages. 
 In our recent study, we adapt LLMs to African languages and obtain new African-centric **Lugha-Llama** language models 
-that consistently achieve best performance on African languages compared to similarly sized baselines. In this blog, we
+that consistently achieve best performance compared to similarly sized baselines when evaluated on three tasks in the [IrokoBench](https://arxiv.org/abs/2406.03368) a complex African languages benchmark. In this blog, we
 describe how to adapt language models to low-resource African languages some major findings.
 
 ### Lugha-Llama
