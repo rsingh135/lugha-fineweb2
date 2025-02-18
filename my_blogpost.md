@@ -24,6 +24,8 @@ We train on WURA data (10 billion tokens) to obtain Lugha-Llama-8B-wura, and com
 high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace 
 FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-8B-wura\_edu and Lugha-Llama-8B-wura\_math respectively.
 
+All our [**Lugha-Llama**](https://huggingface.co/Lugha-Llama) models are available on huggingface.
+
 ### Main Result
 
 <p align="center">
