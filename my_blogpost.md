@@ -10,7 +10,7 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
 
 <div style="display: flex; align-items: flex-start;">
   <!-- Text container -->
-  <div style="flex: 1; padding-right: 20px;">
+  <div style="flex: 1; padding-left: 20px;">
     <p>
       We create new African centric language models "Lugha-Llama" by continuing to pre-train Llama-3.1-8B in the 
       <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus for 2400 steps with a batch size of 512 sequences containing 8192 tokens each. The WURA dataset consists of 16 low-resource African languages and four high-resource languages commonly spoken on the African continent. The languages include Swahili, Amharic, Tigrinya, Oromo, Somali, Kinyarwanda, Hausa, Yoruba, Igbo, Afrikaans, IsiZulu, IsiXhosa, Sotho, Nyanja, Shona, Malagasy, Egyptian Arabic, English, French, and Portuguese.
@@ -18,7 +18,7 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
   </div>
   <!-- Image container -->
   <div>
-    <img src="./images/wura_proportion.png" alt="Main Result" style="width: 60%;">
+    <img src="./images/wura_proportion.png" alt="Wura Proportation" style="width: 40%;">
   </div>
 </div>
 
