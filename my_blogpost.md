@@ -44,7 +44,7 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
         style="width: 40%;"
       >
       <figcaption style="text-align: center; font-style: italic;">
-        Figure 1: Tokens per language in the WURA corpus
+        Figure 1: Tokens per language in the WURA corpus, The languages include Swahili, Amharic, Tigrinya, Oromo, Somali, Kinyarwanda, Hausa, Yoruba, Igbo, Afrikaans, IsiZulu, IsiXhosa, Sotho, Nyanja, Shona, Malagasy, Egyptian Arabic, English, French, and Portuguese.
       </figcaption>
     </figure>
   </div>
