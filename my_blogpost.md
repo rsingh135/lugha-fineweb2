@@ -41,7 +41,7 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
       <img 
         src="./images/wura_proportion.png" 
         alt="WURA Proportion" 
-        style="width: 100%;"
+        style="width: 40%;"
       >
       <figcaption style="text-align: center; font-style: italic;">
         Figure 1: Tokens per language in the WURA corpus
