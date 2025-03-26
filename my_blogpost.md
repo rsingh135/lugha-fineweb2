@@ -23,64 +23,6 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
 </div>
 
 
-<div style="display: flex; justify-content: space-between; align-items: flex-start;">
-  <div style="width: 49%;">
-    <img 
-      src="./images/wura_proportion.png" 
-      alt="WURA Proportion" 
-      style="width: 100%;"
-    >
-  </div>
-  
-  <div style="width: 49%;">
-    <img 
-      src="./images/unimax_proportion.png" 
-      alt="UNIMAX Proportion" 
-      style="width: 100%;"
-    >
-  </div>
-</div>
-
-
-<!-- Container for both images -->
-<div style="
-  display: flex; 
-  flex-wrap: nowrap; 
-  justify-content: space-between; 
-  align-items: flex-start;
-  width: 100%; /* or a fixed max-width if desired */
-">
-
-  <!-- First image (left) -->
-  <div style="width: 48%;">
-    <figure style="margin: 0;">
-      <img 
-        src="/images/wura_proportion.png" 
-        alt="WURA Proportion" 
-        style="width: 100%;"
-      >
-      <figcaption style="text-align: center; font-style: italic;">
-        Figure 1: WURA Proportion
-      </figcaption>
-    </figure>
-  </div>
-
-  <!-- Second image (right) -->
-  <div style="width: 48%;">
-    <figure style="margin: 0;">
-      <img 
-        src="/images/unimax_proportion.png" 
-        alt="UNIMAX Proportion" 
-        style="width: 100%;"
-      >
-      <figcaption style="text-align: center; font-style: italic;">
-        Figure 2: UNIMAX Proportion
-      </figcaption>
-    </figure>
-  </div>
-</div>
-
-
 We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to sample as uniformly as possible across languages while limiting the number of times data is repeated. Rare languages were up-sampled by at most four epochs which incurs negligible changes during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
 We train on WURA data (10 billion tokens) to obtain Lugha-Llama-8B-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-8B-wura\_edu and Lugha-Llama-8B-wura\_math respectively.
 
