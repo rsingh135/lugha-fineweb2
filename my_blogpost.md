@@ -18,12 +18,13 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
   </div>
   
   <div>
-    <img src="./images/wura_proportion.png" alt="Wura Proportation" style="width: 40%;">
+    <img src="./images/sample_proportion.png" alt="Wura Proportation" style="width: 40%;">
   </div>
 </div>
 
+We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to sample as uniformly as possible across languages while limiting the number of times data is repeated. The figure on the right shows tokens per language in the WURA corpus and the sampling proportations using unimax sampling.
 
-We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to sample as uniformly as possible across languages while limiting the number of times data is repeated. Rare languages were up-sampled by at most four epochs which incurs negligible changes during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
+During training rare languages were up-sampled by at most four epochs which incurs negligible changes during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
 We train on WURA data (10 billion tokens) to obtain Lugha-Llama-8B-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-8B-wura\_edu and Lugha-Llama-8B-wura\_math respectively.
 
 All our [**Lugha-Llama**](https://huggingface.co/Lugha-Llama) models are available on huggingface.
