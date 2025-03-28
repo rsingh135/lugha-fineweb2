@@ -17,21 +17,41 @@ All Lugha-Llama models are available on 🤗 [**huggingface hub**](https://huggi
 
 In this blog post, we describe the training setting and data for producing Lugha-Llama.
 
-### Lugha-Llama
+#### The WURA corpus of African languages
 
-<div style="display: flex; align-items: center;">
-  <!-- Text container -->
-  <div style="flex: 1; padding: 0 20px;">
-    <p>
-      We create new African centric language models "Lugha-Llama" by continuing to pre-train Llama-3.1-8B in the 
-      <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus for 2400 steps with a batch size of 512 sequences containing 8192 tokens each. The WURA dataset consists of 16 low-resource African languages and four high-resource languages commonly spoken on the African continent. The languages include Swahili, Amharic, Tigrinya, Oromo, Somali, Kinyarwanda, Hausa, Yoruba, Igbo, Afrikaans, IsiZulu, IsiXhosa, Sotho, Nyanja, Shona, Malagasy, Egyptian Arabic, English, French, and Portuguese. The figure below on the left shows tokens per language in the WURA corpus.
-    </p>
-  </div>
-  
-  <p align="center">
-  <img width="80%" alt="Data Proportation" src="./images/sample_proportion.png">
+<!-- We rely on the WURA corpus. What's special about it? 
+
+How do we sample from it? UniMax
+
+Apart from Unimax, how does our work differs from the WURA paper? 
+(a) we can train a much larger model, recent state-of-the-art
+(b) we explore the effect of adding high-quality English languages
+-->
+
+<a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus
+
+### Combining WURA with English data
+<!-- 
+Llama is predominently English, to prevent catastrophic forgetting, we add some English data.
+We use FineWeb-Edu as a highly curated source of English data as a proxy for the Llama pre-training data.
+-->
+
+
+### Benchmarking our models
+
+<!-- Our results -->
+
+
+
+We create new African centric language models "Lugha-Llama" by continuing to pre-train Llama-3.1-8B in the 
+ for 2400 steps with a batch size of 512 sequences containing 8192 tokens each. The WURA dataset consists of 16 low-resource African languages and four high-resource languages commonly spoken on the African continent. The languages include Swahili, Amharic, Tigrinya, Oromo, Somali, Kinyarwanda, Hausa, Yoruba, Igbo, Afrikaans, IsiZulu, IsiXhosa, Sotho, Nyanja, Shona, Malagasy, Egyptian Arabic, English, French, and Portuguese. The figure below on the left shows tokens per language in the WURA corpus.
+
+<p align="center">
+  <img width="80%" alt="Data Proportation" src="./images/wura_proportions.png">
 </p>
-</div>
+
+### Future directions
+<!--  mention FW2 and better understanding of the linguistic transfer? maybe cite something from the overleaf? -->
 
 We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to sample as uniformly as possible across languages while limiting the number of times data is repeated. The figure above on the right shows tokens per language in the WURA corpus and the sampling proportations using unimax sampling.
 
