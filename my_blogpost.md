@@ -2,6 +2,14 @@
 
 ### Lugha-Llama: Adapting Large Language Models for African Languages
 
+[Happy Buzaaba](https://buzaabah.github.io/)<sup>1*</sup>, [Alexander Wettig](https://www.cs.princeton.edu/~awettig/)<sup>1*</sup>, [David Ifeoluwa Adelan](https://dadelani.github.io/)<sup>2</sup>, [Christiane Fellbaum](https://www.cs.princeton.edu/people/profile/fellbaum)<sup>1</sup>
+
+<sup>*</sup>Equal Contribution
+<sup>1</sup>Princeton University
+<sup>2</sup>Mila, McGill University & Canada CIFAR AI Chair
+
+-----------------------------------------------------------------------------------------------
+
 How to adapt large language models (LLMs) to low-resource African languages that remain underrepresented in large  training datasets is the question we answer in this blogpost. Although LLMs achieve impressive results in a wide range of natural language applications, they often struggle to recognize low-resource African languages. 
 In our recent study, we adapt LLMs to African languages and obtain new African-centric **Lugha-Llama** language models that consistently achieve best performance compared to similarly sized baselines when evaluated on three tasks in
 [IrokoBench](https://arxiv.org/abs/2406.03368) a complex African languages benchmark. This blog describes how we adapt language models to low-resource African languages and some major findings.
