@@ -18,7 +18,7 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
   </div>
   
   <p align="center">
-  <img width="60%" alt="Data Proportation" src="./images/sample_proportion.png">
+  <img width="80%" alt="Data Proportation" src="./images/sample_proportion.png">
 </p>
 </div>
 
