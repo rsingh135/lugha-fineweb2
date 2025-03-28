@@ -66,7 +66,7 @@ We introduce three Lugha-Llama models based on continued pre-training, which ach
 ### Citation
 If you are using the Lugha Llama models, please cite our blog post!
 ```bibtex
-@online{buzaaba2025,
+@online{buzaaba2025lugha,
   author    = {Happy Buzaaba and Alexander Wettig and David Ifeoluwa Adelan and Christiane Fellbaum},
   title     = {Lugha-Llama: Adapting Large Language Models for African Languages},
   year      = {2025},
