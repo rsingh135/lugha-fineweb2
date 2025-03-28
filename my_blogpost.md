@@ -22,10 +22,6 @@ In our recent study, we adapt LLMs to African languages and obtain new African-c
 </p>
 </div>
 
-<p align="center">
-  <img width="60%" alt="Data Proportation" src="./images/sample_proportion.png">
-</p>
-
 We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151), which attempts to sample as uniformly as possible across languages while limiting the number of times data is repeated. The figure above on the right shows tokens per language in the WURA corpus and the sampling proportations using unimax sampling.
 
 During training rare languages were up-sampled by at most four epochs which incurs negligible changes during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
