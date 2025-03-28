@@ -48,3 +48,8 @@ NB: When considering the average scores over low-resource African languages, all
 <p>
 We observe that including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
 </p>
+
+### Conclusion
+<p>
+We introduce three Lugha-Llama models based on continued pre-training, which achieve best-in-class performance on the challenging IrokoBench tasks. We demonstrate that combining African language pre-training data with educational English documents can improve downstream performance.
+</p>
