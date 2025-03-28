@@ -2,17 +2,20 @@
 
 ### Lugha-Llama: Adapting Large Language Models for African Languages
 
-[Happy Buzaaba](https://buzaabah.github.io/)<sup>1*</sup>, [Alexander Wettig](https://www.cs.princeton.edu/~awettig/)<sup>1*</sup>, [David Ifeoluwa Adelan](https://dadelani.github.io/)<sup>2</sup>, [Christiane Fellbaum](https://www.cs.princeton.edu/people/profile/fellbaum)<sup>1</sup>
+[Happy Buzaaba](https://buzaabah.github.io/)<sup>1</sup>, [Alexander Wettig](https://www.cs.princeton.edu/~awettig/)<sup>1</sup>, [David Ifeoluwa Adelan](https://dadelani.github.io/)<sup>2</sup>, [Christiane Fellbaum](https://www.cs.princeton.edu/people/profile/fellbaum)<sup>1</sup>
 
-<sup>*</sup>Equal Contribution
 <sup>1</sup>Princeton University
 <sup>2</sup>Mila, McGill University & Canada CIFAR AI Chair
 
 -----------------------------------------------------------------------------------------------
 
-How to adapt large language models (LLMs) to low-resource African languages that remain underrepresented in large  training datasets is the question we answer in this blogpost. Although LLMs achieve impressive results in a wide range of natural language applications, they often struggle to recognize low-resource African languages. 
-In our recent study, we adapt LLMs to African languages and obtain new African-centric **Lugha-Llama** language models that consistently achieve best performance compared to similarly sized baselines when evaluated on three tasks in
-[IrokoBench](https://arxiv.org/abs/2406.03368) a complex African languages benchmark. This blog describes how we adapt language models to low-resource African languages and some major findings.
+Low-resource african languages remain underrepresented in the large training datasets of large language models (LLMs) and, as a result, LLMs struggle to understand these languages.
+We are releasing three African-centric **Lugha-Llama** models, that achieve the *best performance* among open-source models on
+[IrokoBench](https://arxiv.org/abs/2406.03368), a challenging African languages benchmark.
+
+All Lugha-Llama models are available on 🤗 [**huggingface hub**](https://huggingface.co/Lugha-Llama).
+
+This blog describes how we perform additional pre-training on a corpus of African lanugages to adapt a Llama-3.1-8B model.
 
 ### Lugha-Llama
 
@@ -34,8 +37,6 @@ We sample from a multilingual unbalanced WURA corpus using [UniMax sampling](htt
 
 During training rare languages were up-sampled by at most four epochs which incurs negligible changes during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
 We train on WURA data (10 billion tokens) to obtain Lugha-Llama-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-wura\_edu and Lugha-Llama-wura\_math respectively.
-
-All our [**Lugha-Llama**](https://huggingface.co/Lugha-Llama) models are available on huggingface.
 
 ### Main Result
 
