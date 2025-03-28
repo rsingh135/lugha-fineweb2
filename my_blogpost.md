@@ -44,4 +44,7 @@ French (fra) are excluded from average.
 NB: When considering the average scores over low-resource African languages, all three models perform better than all baselines across AfriMMLU, AfriMGSM, and AfriXNLI. The adaptation to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
 </p>
 
-### Key Insights
+### Key Observation
+<p>
+We observe that including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
+</p>
