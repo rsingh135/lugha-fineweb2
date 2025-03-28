@@ -32,11 +32,14 @@ All our [**Lugha-Llama**](https://huggingface.co/Lugha-Llama) models are availab
 ### Main Result
 
 <p>
-By evaluating on the complex IrokoBench, we show that Lugha-Llama models outperfom baselines on all the tasks. In the table below we show the perfromance of our models on the three tasks in IrokoBench as compared to similary sized baselines. The languages in italic are not present in the continual pre-training data. † high-resource languages English (eng) and 
+By evaluating on the complex IrokoBench, we show that Lugha-Llama models outperfom baselines on all the tasks. In the table below we compare the three Lugha-llama models to
+the baselines on three tasks in IrokoBench. The languages in italic are not present in the continual pre-training data. † high-resource languages English (eng) and 
 French (fra) are excluded from average.
 </p>
 <p align="center">
   <img width="60%" alt="Main Result" src="./images/Main_table.png">
 </p>
 
+NB: When considering the average scores over low-resource African languages, all three models perform better than all baselines across AfriMMLU, AfriMGSM, and AfriXNLI. The adaptation to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
 
+Key Insights
