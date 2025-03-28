@@ -10,12 +10,12 @@
 -----------------------------------------------------------------------------------------------
 
 Low-resource african languages remain underrepresented in the large training datasets of large language models (LLMs) and, as a result, LLMs struggle to understand these languages.
-We are releasing three African-centric **Lugha-Llama** models, that achieve the *best performance* among open-source models on
+We are releasing three African-centric **Lugha-Llama** models based on [Llama-3.1-8B](https://huggingface.co/meta-llama/Llama-3.1-8B), which achieve the *best performance* among open-source models on
 [IrokoBench](https://arxiv.org/abs/2406.03368), a challenging African languages benchmark.
 
 All Lugha-Llama models are available on 🤗 [**huggingface hub**](https://huggingface.co/Lugha-Llama).
 
-This blog describes how we perform additional pre-training on a corpus of African lanugages to adapt a Llama-3.1-8B model.
+In this blog post, we describe the training setting and data for producing Lugha-Llama.
 
 ### Lugha-Llama
 
