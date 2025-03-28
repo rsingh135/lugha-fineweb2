@@ -63,5 +63,14 @@ We observe that including data from FineWeb-Edu consistently boosts the performa
 We introduce three Lugha-Llama models based on continued pre-training, which achieve best-in-class performance on the challenging IrokoBench tasks. We demonstrate that combining African language pre-training data with educational English documents can improve downstream performance.
 </p>
 
-### Acknowledgement
+### Citation
+If you are using the Lugha Llama models, please cite our blog post!
+```bibtex
+@online{buzaaba2025,
+  author    = {Happy Buzaaba and Alexander Wettig and David Ifeoluwa Adelan and Christiane Fellbaum},
+  title     = {Lugha-Llama: Adapting Large Language Models for African Languages},
+  year      = {2025},
+  url       = {TBD}
+}
+```
 
