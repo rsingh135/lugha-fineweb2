@@ -42,7 +42,6 @@ Some existing studies have attempted to adapt multilingual models to low-resourc
 2. [Lugha-Llama-8B-wura_edu](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_edu): Given that the base model Llama-3.1-8B is predominently English, we add some English data to prevent catastrophic forgetting. We combine 6B tokens from WURA corpus with 4B tokens from [FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) high-quality English Educational documents. 
 3. [Lugha-Llama-8B-wura_math](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_math): To boost the mathematical reasoning abilities of African language models, We combine 6B tokens from WURA corpus with 4B tokens from [OpenWebMath](https://huggingface.co/datasets/open-web-math/open-web-math) dataset which contains documents with mathematical content. 
 
-
 <!-- We rely on the WURA corpus. What's special about it? 
 
 How do we sample from it? UniMax
@@ -63,9 +62,8 @@ We use FineWeb-Edu as a highly curated source of English data as a proxy for the
 
 ### Benchmarking our models
 
-
 <p align="center">
-  <img width="80%" alt="Data Proportation" src="./images/Average_score.png">
+  <img width="80%" alt="Average Score" src="./images/Average_score.png">
 </p>
 
 <!-- Our results -->
