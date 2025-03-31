@@ -44,9 +44,6 @@ Some existing studies have attempted to adapt multilingual models to low-resourc
 
 
 
- to obtain Lugha-Llama-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-wura\_edu and Lugha-Llama-wura\_math respectively.
-
-
 
 
 <!-- We rely on the WURA corpus. What's special about it? 
