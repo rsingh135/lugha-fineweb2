@@ -43,9 +43,6 @@ Some existing studies have attempted to adapt multilingual models to low-resourc
 3. [Lugha-Llama-8B-wura_math](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_math): To boost the mathematical reasoning abilities of African language models, We combine 6B tokens from WURA corpus with 4B tokens from [OpenWebMath](https://huggingface.co/datasets/open-web-math/open-web-math) dataset which contains documents with mathematical content. 
 
 
-
-
-
 <!-- We rely on the WURA corpus. What's special about it? 
 
 How do we sample from it? UniMax
@@ -57,14 +54,15 @@ Apart from Unimax, how does our work differs from the WURA paper?
 <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus
 -->
 
-### Combining WURA with English data
-<!-- 
+<!--
+ ### Combining WURA with English data
+ 
 Llama is predominently English, to prevent catastrophic forgetting, we add some English data.
 We use FineWeb-Edu as a highly curated source of English data as a proxy for the Llama pre-training data.
 -->
 
-
 ### Benchmarking our models
+
 
 <!-- Our results -->
 
