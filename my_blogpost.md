@@ -66,7 +66,7 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
  The most exciting result is that on averaging over low-resource African languages, all three of our models consistently achieve the best performance across AfriMMLU, AfriMGSM, and AfriXNLI amongst similarly sized baselines.
  
 <p align="center">
-  <img width="80%" alt="Average Score" src="./images/Average_score.png">
+  <img width="80%" alt="Average Score" src="./images/Avg_score.png">
 </p>
 
 
