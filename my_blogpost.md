@@ -75,7 +75,7 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
 
 
 The table below shows a detailed comparision of Lugha-llama models to the baselines per language for all three tasks in IrokoBench. The languages in italic are not present in the continual pre-training data. † indicates average values without English (eng) and French (fra).
-- The adaptation to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
+- Adapting the pre-trained model to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
 
 </p>
 <p align="center">
