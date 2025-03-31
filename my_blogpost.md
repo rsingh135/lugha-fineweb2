@@ -33,8 +33,19 @@ The figure below shows tokens per language in our training corpus and the sampli
 </p>
 
 
+### Lugha-Llama Models
+Lugha-Llama models were obtained by adapting Llama-3.1-8B model to 16 low-resource African languages and 3 high-resource languages commonly spoken on the African continent namely: English, French and Portuguese. 
 
-We train on WURA data (10 billion tokens) to obtain Lugha-Llama-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-wura\_edu and Lugha-Llama-wura\_math respectively.
+Some existing studies have attempted to adapt multilingual models to low-resource African languages through instruction tuning [AFRINSTRUCT](https://aclanthology.org/2024.findings-emnlp.793.pdf) and continued pre-training [AfroLlama_V1](https://huggingface.co/Jacaranda/AfroLlama_V1). Unlike previous attempts, we release three Lugha-Llama models trained on 10 billion tokens sampled from WURA corpus with three different data mixtures: 
+
+1. Lugha-Llama-8B-wura
+2. Lugha-Llama-8B-wura_edu
+3. Lugha-Llama-8B-wura_math
+
+
+
+
+ to obtain Lugha-Llama-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-wura\_edu and Lugha-Llama-wura\_math respectively.
 
 
 
