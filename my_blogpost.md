@@ -19,7 +19,7 @@ In this blog post, we describe the training setting and data for producing Lugha
 
 #### The WURA corpus of African languages
 
-We rely on an openly available multilingual <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus of African languages to train our models. The corpus which comprises of sixteen African languages and four high-resource languages commonly spoken on the African continent, was collected by carefuly inspecting and cleaning mC4 and crawling African websites. It also includes 3 languages with non-latin scripts, namely Amharic, Arabic and Tigirinya. 
+We rely on an openly available multilingual <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus of African languages to train our models. The corpus which comprises of sixteen African languages and four high-resource languages commonly spoken on the African continent, it was collected by carefuly inspecting and cleaning mC4 and crawling African websites. It also includes 3 languages with non-latin scripts, namely Amharic, Arabic and Tigirinya. 
 
 ### Sampling from WURA corpus
 
