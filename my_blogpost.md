@@ -38,7 +38,7 @@ Lugha-Llama models were obtained by adapting Llama-3.1-8B model to 16 low-resour
 
 Some existing studies have attempted to adapt multilingual models to low-resource African languages through instruction tuning [AFRINSTRUCT](https://aclanthology.org/2024.findings-emnlp.793.pdf) and continued pre-training [AfroLlama_V1](https://huggingface.co/Jacaranda/AfroLlama_V1). Unlike previous attempts, we release three Lugha-Llama models trained on 10 billion tokens sampled from WURA corpus with three different data mixtures: 
 
-1. Lugha-Llama-8B-wura
+1. Lugha-Llama-8B-wura: We initialize the model with Llama-3.1-8B and train on 10B tokens sampled from WURA corpus using a batch size of 512 sequences containing 8192 tokens each. 
 2. Lugha-Llama-8B-wura_edu
 3. Lugha-Llama-8B-wura_math
 
