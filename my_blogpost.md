@@ -73,7 +73,7 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
   <img width="80%" alt="Average Score" src="./images/Avg_score.png">
 </p>
 
-The table below shows a detailed comparision Lugha-llama models to the baselines per language for all three tasks in IrokoBench. The languages in italic are not present in the continual pre-training data. † indicates average values without English (eng) and French (fra).
+The table below shows a detailed comparision of Lugha-llama models to the baselines per language for all three tasks in IrokoBench. The languages in italic are not present in the continual pre-training data. † indicates average values without English (eng) and French (fra).
 
 </p>
 <p align="center">
@@ -86,7 +86,7 @@ Llama-3.1-8B is predominently English, to avoid catastrophic forgetting we add E
 - Including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
 -->
 
-<!-- Our results -->
+<!-- Our results 
 
 
 ### Main Result
@@ -100,6 +100,7 @@ French (fra) are excluded from average.
   <img width="60%" alt="Main Result" src="./images/Main_table.png">
 </p>
 
+-->
 
 ### Future directions
 <!--  mention FW2 and better understanding of the linguistic transfer? maybe cite something from the overleaf? -->
