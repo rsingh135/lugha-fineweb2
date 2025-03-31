@@ -104,15 +104,15 @@ French (fra) are excluded from average.
 
 -->
 
-### Future directions
+### Conclusion and Future directions
 <!--  mention FW2 and better understanding of the linguistic transfer? maybe cite something from the overleaf? -->
 
+We introduce three Lugha-Llama models based on continued pre-training, which achieve best state-of-the-art performance on the challenging IrokoBench tasks. We demonstrate that combining African language pre-training data with high-quality English documents from FineWeb-Edu and OpenWeb-Math improves downstream task performance. Such cross-lingual generalization has been studied previously [Ye et al.,](https://arxiv.org/abs/2306.06688). Interesting future directions include gaining a better understanding of linguistic transfer and exploring whether combining high-quality non-English data from [FineWeb2](https://github.com/huggingface/fineweb-2) achieves similar improvements.
 
-
-
-<p>
-NB: When considering the average scores over low-resource African languages, all three models perform better than all baselines across AfriMMLU, AfriMGSM, and AfriXNLI. The adaptation to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
-</p>
+<!--
+Apart from Unimax, how does our work differs from the WURA paper? 
+(a) we can train a much larger model, recent state-of-the-art
+(b) we explore the effect of adding high-quality English languages
 
 ### Key Observation
 <p>
@@ -123,7 +123,7 @@ We observe that including data from FineWeb-Edu consistently boosts the performa
 <p>
 We introduce three Lugha-Llama models based on continued pre-training, which achieve best-in-class performance on the challenging IrokoBench tasks. We demonstrate that combining African language pre-training data with educational English documents can improve downstream performance.
 </p>
-
+-->
 ### Citation
 If you are using the Lugha Llama models, please cite our blog post!
 ```bibtex
