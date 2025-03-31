@@ -63,7 +63,11 @@ We use FineWeb-Edu as a highly curated source of English data as a proxy for the
 ### Benchmarking our models
 We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) to evaluate on knowledge-based question answering (AfriMMLU),  mathematical reasoning (AfriMGSM), and natural language inference (AfriXNLI) three tasks in IrokoBench derived from subsets of [MMLU](https://arxiv.org/pdf/2009.03300), [MGSM](https://arxiv.org/pdf/2210.03057) and [XNLI](https://aclanthology.org/D18-1269/) respectively. 
 
- The most exciting result is that on averaging over low-resource African languages, all three of our models consistently achieve the best performance across AfriMMLU, AfriMGSM, and AfriXNLI amongst similarly sized baselines.
+ - The most exciting result is that on averaging over low-resource African languages, all three Lugha-Llama models consistently achieve the best performance across AfriMMLU, AfriMGSM, and AfriXNLI amongst similarly sized baselines.
+
+ <!-- Llama-3.1-8B is predominently English, to avoid catastrophic forgetting we add English data to the WURA corpus. 
+ -->
+- Including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
  
 <p align="center">
   <img width="80%" alt="Average Score" src="./images/Avg_score.png">
