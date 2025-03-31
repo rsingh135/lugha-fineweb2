@@ -62,6 +62,9 @@ We use FineWeb-Edu as a highly curated source of English data as a proxy for the
 
 ### Benchmarking our models
 
+## Combining WURA with English data
+We observe that including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM
+
 <p align="center">
   <img width="80%" alt="Average Score" src="./images/Average_score.png">
 </p>
