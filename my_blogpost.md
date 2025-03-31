@@ -64,6 +64,10 @@ We use FineWeb-Edu as a highly curated source of English data as a proxy for the
 ### Benchmarking our models
 
 
+<p align="center">
+  <img width="80%" alt="Data Proportation" src="./images/Average_score.png">
+</p>
+
 <!-- Our results -->
 
 
