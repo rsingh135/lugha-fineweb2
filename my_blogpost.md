@@ -73,9 +73,6 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
 ### Combining WURA with English data
 We observe that including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM
 
-<p align="center">
-  <img width="80%" alt="Average Score" src="./images/Average_score.png">
-</p>
 
 <!-- Our results -->
 
