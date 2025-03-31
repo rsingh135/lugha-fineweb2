@@ -60,7 +60,7 @@ Llama is predominently English, to prevent catastrophic forgetting, we add some 
 We use FineWeb-Edu as a highly curated source of English data as a proxy for the Llama pre-training data.
 -->
 
-## Benchmarking our models
+### Benchmarking our models
 We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) to evaluate on knowledge-based question answering (AfriMMLU),  mathematical reasoning (AfriMGSM), and natural language inference (AfriXNLI) three tasks in IrokoBench derived from subsets of [MMLU](https://arxiv.org/pdf/2009.03300), [MGSM](https://arxiv.org/pdf/2210.03057) and [XNLI](https://aclanthology.org/D18-1269/) respectively. 
 
  The most exciting result is that on averaging over low-resource African languages, all three of our models consistently achieve the best performance across AfriMMLU, AfriMGSM, and AfriXNLI amongst similarly sized baselines.
