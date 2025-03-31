@@ -73,17 +73,21 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
   <img width="80%" alt="Average Score" src="./images/Avg_score.png">
 </p>
 
+The table below shows a detailed comparision Lugha-llama models to the baselines per language for all three tasks in IrokoBench. The languages in italic are not present in the continual pre-training data. † indicates average values without English (eng) and French (fra).
 
+</p>
+<p align="center">
+  <img width="80%" alt="Main Result" src="./images/Main_table.png">
+</p>
+
+<!--
 #### Combining WURA with English data
 Llama-3.1-8B is predominently English, to avoid catastrophic forgetting we add English data to the WURA corpus. 
 - Including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
-
+-->
 
 <!-- Our results -->
 
-
-### Future directions
-<!--  mention FW2 and better understanding of the linguistic transfer? maybe cite something from the overleaf? -->
 
 ### Main Result
 
@@ -95,6 +99,13 @@ French (fra) are excluded from average.
 <p align="center">
   <img width="60%" alt="Main Result" src="./images/Main_table.png">
 </p>
+
+
+### Future directions
+<!--  mention FW2 and better understanding of the linguistic transfer? maybe cite something from the overleaf? -->
+
+
+
 
 <p>
 NB: When considering the average scores over low-resource African languages, all three models perform better than all baselines across AfriMMLU, AfriMGSM, and AfriXNLI. The adaptation to African languages increases AfriMMLU scores by up to 8 percentage points compared to Llama-3.1-8B, with the largest improvements in Igbo (ibo) language.
