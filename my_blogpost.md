@@ -19,6 +19,25 @@ In this blog post, we describe the training setting and data for producing Lugha
 
 #### The WURA corpus of African languages
 
+We rely on an openly available multilingual <a href="https://aclanthology.org/2023.emnlp-main.11.pdf">WURA</a> corpus of African languages to train our models. The corpus which comprises of sixteen African languages and four high-resource languages commonly spoken on the African continent, was collected by carefuly inspecting and cleaning mC4 and crawling African websites. It also includes 3 languages with non-latin scripts, namely Amharic, Arabic and Tigirinya. 
+
+### Sampling from WURA corpus
+
+One of the challenges of multilingual model pre-training is data imbalance. Given an imbalanced multilingual corpus like WURA, it is important to carefully control how many times a dataset can be repeated during training to avoid overfitting and memorization.
+
+For training purposes, we sample from 19 languages in WURA corpus using [UniMax sampling](https://arxiv.org/abs/2304.09151). Unimax attempts to sample as uniformaly as possible across languages while controling the extent of data repeats of any language. Rare languages were up-sampled by at most four epochs which was found to incur no discernible degradation during model training [Muennighoff et al.,](https://openreview.net/pdf?id=j5BuTrEj35). 
+
+The figure below shows tokens per language in our training corpus and the sampling proportations using unimax sampling.
+
+
+We train on WURA data (10 billion tokens) to obtain Lugha-Llama-wura, and combine WURA data (6 billion tokens) with high-quality English educational documents from [FineWeb-Edu](https://arxiv.org/abs/2306.01116) (4 billion tokens), in a similar setting we replace FineWeb-Edu with [OpenWeb-Math](https://arxiv.org/abs/2310.06786) to obtain Lugha-Llama-wura\_edu and Lugha-Llama-wura\_math respectively.
+
+<p align="center">
+  <img width="80%" alt="Data Proportation" src="./images/wura_proportions.png">
+</p>
+
+
+
 <!-- We rely on the WURA corpus. What's special about it? 
 
 How do we sample from it? UniMax
