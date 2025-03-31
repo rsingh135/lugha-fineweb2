@@ -36,12 +36,11 @@ The figure below shows tokens per language in our training corpus and the sampli
 ### Lugha-Llama Models
 Lugha-Llama models were obtained by adapting Llama-3.1-8B model to 16 low-resource African languages and 3 high-resource languages commonly spoken on the African continent namely: English, French and Portuguese. 
 
-Some existing studies have attempted to adapt multilingual models to low-resource African languages through instruction tuning [AFRINSTRUCT](https://aclanthology.org/2024.findings-emnlp.793.pdf) and continued pre-training [AfroLlama_V1](https://huggingface.co/Jacaranda/AfroLlama_V1). Unlike previous attempts, we release three Lugha-Llama models trained on 10 billion tokens sampled from WURA corpus with three different data mixtures: 
+Some existing studies have attempted to adapt multilingual models to low-resource African languages through instruction tuning [AFRINSTRUCT](https://aclanthology.org/2024.findings-emnlp.793.pdf) and continued pre-training [AfroLlama_V1](https://huggingface.co/Jacaranda/AfroLlama_V1). Unlike previous attempts, we release three state-of-art Lugha-Llama models trained on WURA corpus with three different data mixtures: 
 
-1. [Lugha-Llama-8B-wura](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura): We initialize the model with Llama-3.1-8B and train on 10B tokens sampled from WURA corpus using a batch size of 512 sequences containing 8192 tokens each. 
-2. Lugha-Llama-8B-wura_edu
-3. Lugha-Llama-8B-wura_math
-
+1. [Lugha-Llama-8B-wura](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura): We sample 10B tokens from WURA corpus and train on Llama-3.1-8B using a batch size of 512 sequences containing 8192 tokens each. 
+2. [Lugha-Llama-8B-wura_edu](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_edu): Given that Llama-3.1-8B the base model is predominently English, we add some English data to prevent catastrophic forgetting. We combine 6B tokens from WURA corpus with 4B tokens from [FineWeb-Edu](https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu) high-quality English Educational documents. 
+3. [Lugha-Llama-8B-wura_math](https://huggingface.co/Lugha-Llama/Lugha-Llama-8B-wura_math): To boost the mathematical reasoning abilities of African language models, We combine 6B tokens from WURA corpus with 4B tokens from [OpenWebMath](https://huggingface.co/datasets/open-web-math/open-web-math) dataset which contains documents with mathematical content. 
 
 
 
