@@ -72,7 +72,7 @@ We make use of the [LM Evaluation Harness](https://github.com/EleutherAI/lm-eval
 
 #### Combining WURA with English data
 Llama-3.1-8B is predominently English, to avoid catastrophic forgetting we add English data to the WURA corpus. 
-Including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
+- Including data from FineWeb-Edu consistently boosts the performance across languages in AfriMMLU and including English data from OpenWebMath improves performance in AfriMGSM.
 
 
 <!-- Our results -->
